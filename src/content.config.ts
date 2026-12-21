@@ -21,6 +21,7 @@ const stories = defineCollection({
   loader: glob({base: './src/pages/stories', pattern: "**/*.md"}),
   schema: z.object({
     title: z.string(),
+    opinion:z.boolean().optional(),
     author: z.string(),
     date: z.coerce.date(),
     image: z.object({
@@ -28,10 +29,9 @@ const stories = defineCollection({
       alt: z.string()
     }),
     credits: z.object({
-      image: z.optional(z.string()),
-      sources: z.optional(z.array(z.string()))
+      image: z.string().optional(),
+      sources: z.array(z.string()).optional()
     }),
-    opinion:z.optional(z.boolean())
   })
 })
 
