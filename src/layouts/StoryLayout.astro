@@ -30,7 +30,7 @@ const {frontmatter} = Astro.props; // for some reason, `frontmatter` MUST be in 
       <p>Image credit: {frontmatter.credits.image}</p>
       
       <!-- only render the ul if there are sources -->
-      {frontmatter.credits.sources &&
+      {frontmatter.credits.sources ?
         <span>Sources:</span>
         <ul class="pl-8">
           {frontmatter.credits.sources.map((source:URL) => (
@@ -41,6 +41,8 @@ const {frontmatter} = Astro.props; // for some reason, `frontmatter` MUST be in 
             </li>
           ))}
         </ul>
+      :
+      	<span>Source: Primary</span>
       }
     </div>
   </div>
