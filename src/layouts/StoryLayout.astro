@@ -6,6 +6,18 @@ const {frontmatter} = Astro.props; // for some reason, `frontmatter` MUST be in 
 // NOTE
 // maybe do something to convert the `date` prop to a more human-readable format or to long form
 // also this layout as it is now is VERY bare-bones and is only for testing purposes
+
+// this bit here is used to properly format dates
+// (same stuff as in src/pages/stories.astro)
+// https://petermorgan.dev/blog/format-blog-post-dates-astro/
+const dateOptions: object = {
+	year: "numeric",
+	month: "long",
+	day: "numeric",
+};
+function formatDate(date:Date) {
+  return new Date(date).toLocaleDateString("en-US", dateOptions);
+}
 ---
 
 <BaseLayout title={`${frontmatter.title} | Stu's News`} header={frontmatter.title}>
@@ -17,7 +29,7 @@ const {frontmatter} = Astro.props; // for some reason, `frontmatter` MUST be in 
     />
 
     <p class="text-brown/80">
-      Written by {frontmatter.author} • {frontmatter.date}
+      Written by {frontmatter.author} • {formatDate(frontmatter.date)}
     </p>
 
     <Prose>
