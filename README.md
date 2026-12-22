@@ -52,8 +52,8 @@ This is where the actual story goes.
 The website is built with the [Astro framework](https://astro.build). You can read their docs [here](https://docs.astro.build).</br>
 I'm also planning to use [Pages CMS](https://pagescms.org/) to make adding content super easy :)
 
-Here's a list of essential commands for development. Make sure you have nodejs and npm installed and that you're currently in the project directory (`.../stus-news-web`).
-|🧑‍💻 Command|Fuction|
+Here's a list of essential commands for development in case you want to contribute. Make sure you have nodejs and npm installed on your machine and that you're currently in the project directory (`.../stus-news-web`) when you run these.
+|🧑‍💻 Command|Function|
 |-------|-------|
 |`npm install`|Install all dependencies|
 |`npm run dev`|Start the live dev server|
@@ -62,6 +62,8 @@ Here's a list of essential commands for development. Make sure you have nodejs a
 
 ## Deployment
 I'll be using Vercel to deploy the website and I'll probably buy a domain from [Web Hosting Canada](https://whc.ca/en). While the site is still in development, it'll be deployed as https://stus-news-web.vercel.app, which will also be used as a fallback in case I encounter any issues with the custom .ca domain.
+
+Since the NWPSA wants to own the official domain (not the vercel one), I might end up moving the building process from vercel to WHC when it's ready. 
 
 ## Tasks
 |📋Item|Status|
