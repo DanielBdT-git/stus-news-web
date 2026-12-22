@@ -36,6 +36,7 @@ Once all that is done, I will review and (hopefully) merge your story into the "
 layout: "/src/layouts/StoryLayout.astro"
 title: "Story Title"
 opinion: false
+top: false
 author: "Author's Name"
 date: YYYY-MM-DD
 image:
@@ -47,6 +48,19 @@ credits:
 ---
 This is where the actual story goes.
 ```
+### Frontmatter schema:
+|Property|Type|Use|
+|-|-|-|
+|`layout`|astro file|Defines styles used with that markdown story. Don't touch this one.|
+|`title`|string|Title of the story. Try to keep this short.|
+|`opinion`|boolean|Defines whether to display the "opinion" tag on the story.|
+|`top`|boolean|Defines whether that story is the big one on the home page. This should be the same as the first story on the paper copy.|
+|`author`|string|Author of the story. Use full names and proper capitalization.|
+|`date`|date|Publication date of the issue, so all stories from the same week will have the same `date`|
+|`image.url`|URL or file path|As specified above, defines the path to the story image. Takes either a web link or a path relative to `public\`|
+|`image.alt`|string|Image alt text for accessibility purposes. Keep this consice.|
+|`credits.image`|string|Who took the photo and/or where you got it. If a team member took it, just list them.|
+|`credits.sources`|array of URLs|List of web sources used in the story.|
 
 ## Development
 The website is built with the [Astro framework](https://astro.build). You can read their docs [here](https://docs.astro.build).</br>
