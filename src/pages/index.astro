@@ -1,17 +1,56 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { getCollection } from "astro:content";
+const fullStoryArray = await getCollection("stories");
+
+// The home page only needs stories from the latest publication, so we need to find
+// the latest date property
+const latestTime = Math.max(...fullStoryArray.map((story) => story.data.date.getTime()));
+// First we get a list of all their dates as timestamps for easy comparison, which is
+// piped into Math.max() to obtain the highest value.
+// The ... turns the collection array into like a list of column-separated values
+// so instead of having Math.max([1,2,3]), it gets Math.max(1,2,3), which is the proper format.
+
+// Then filter out all the stories that have that date to make a new array
+const latestStoryArray = fullStoryArray.filter((story) => story.data.date.getTime() === latestTime);
+// this essentially looks at every entry in the full array and only keeps
+// whatever has a date property that matches latestTime
+
+// this bit here gets the "top" story - the big one that's on the left
+// also remove it from the other array
+const topStory = latestStoryArray.find((story) => story.data.top);
+
+// finally, remove that one from the array
+const latestNotTopStoryArray = latestStoryArray.filter((story) => !story.data.top)
 ---
 
+<!-- 
+alr so I made a "top" property for markdown stories.
+I plan to have it dictate which story is the big one on the homepage.
+-->
+
 <BaseLayout title="Stu's News" header="Latest News">
-	<p>
-		Here I was thinking of having EITHER the first however many stories in the array OR everything from that week, idk which would make more sense.
-	</p>
-	<div class="flex flex-col gap-1 mt-2 *:hover:underline">
-		<a href="/stories/1-1-jpii-student-walkout">Week 1 Story 1</a>
-		<a href="/stories/1-2-nwp-provincial-races">Week 1 Story 2</a>
-		<a href="/stories/1-3-grande-prairie-police-changes">Week 1 Story 3</a>
-		<a href="/stories/2-1-remembrance-day">Week 2 Story 1</a>
-		<a href="/stories/2-2-the-microsoft-outage">Week 2 Story 2</a>
-		<a href="/stories/2-3-art-gallery-reopens-after-months-of-renovations">Week 2 Story 3</a>
+	<div class="flex flex-row gap-8">
+		{topStory &&
+			<a
+				class="flex flex-col p-12 justify-between custom-shadow hover:bg-brown/10 w-150"
+				href={`/stories/${topStory.id}`}
+				target="_blank"
+			>
+				<img src={topStory.data.image.url}/>
+				<p class="text-2xl text-brown">{topStory.data.title}</p>
+			</a>
+		}
+		<div class="flex flex-col gap-8">
+			{latestNotTopStoryArray.map((story) => 
+				<a
+					class="p-12 custom-shadow hover:bg-brown/10"
+					href={`/stories/${story.id}`}
+					target="_blank"
+				>
+					<p class="text-2xl text-brown">{story.data.title}</p>
+				</a>
+			)}
+		</div>
 	</div>
 </BaseLayout>

@@ -22,6 +22,7 @@ const stories = defineCollection({
   schema: z.object({
     title: z.string(),
     opinion:z.boolean().optional(),
+    top: z.boolean().optional(),
     author: z.string(),
     date: z.coerce.date(),
     image: z.object({
