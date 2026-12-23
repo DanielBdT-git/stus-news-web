@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "GTA 6's Massive Success"
+opinion: false
 author: "Jenaye Moffatt"
 date: 2026-11-30
 image:
