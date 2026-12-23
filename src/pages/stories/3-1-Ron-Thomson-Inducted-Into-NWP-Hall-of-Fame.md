@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "Ron Thomson Inducted Into NWP Hall of Fame"
+opinion: false
 author: "Jenaye Moffatt"
 date: 2026-11-23
 image:
