@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "Billionaire Warren Buffet Dead"
+opinion: false
 author: "Ethan Bartie"
 date: 2026-11-30
 image:
