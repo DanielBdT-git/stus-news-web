@@ -2,6 +2,8 @@
 import BaseLayout from "./BaseLayout.astro";
 import Prose from "../components/Prose.astro"; // the Prose component handles tailwind styling for markdown
 import Separator from "../components/Separator.astro";
+import StoryCard from "../components/StoryCard.astro";
+import OpinionTag from "../components/OpinionTag.astro";
 
 // these two are for checking if the pfp image exists
 import fs from "node:fs";
@@ -40,7 +42,6 @@ const authorImagePath = `/members/${imageExists ? authorFirstName : "unknown"}.w
 // this bit here fetches all stories from the same issue to put at the bottom of the page
 // it checks that the date matches and that the title does not
 import { getCollection } from "astro:content";
-import IndexStoryCard from "../components/IndexStoryCard.astro";
 const fullStoryArray = await getCollection("stories");
 const sameWeekStoryArray = fullStoryArray.filter((story) => story.data.date.getTime() === new Date(frontmatter.date).getTime() && story.data.title != frontmatter.title);
 // apparently you can't === the dates normally so you gotta do .getTime() and the new Date().getTime() thing here 
@@ -48,11 +49,14 @@ const sameWeekStoryArray = fullStoryArray.filter((story) => story.data.date.getT
 
 <BaseLayout title={`${frontmatter.title} | Stu's News`} header={frontmatter.title}>
   <div class="flex flex-col gap-8 max-w-200">
-    <img
-      class="custom-shadow aspect-[16/9] object-cover max-w-200"
-      src={frontmatter.image.url}
-      alt={frontmatter.image.alt}
-    />
+    <div class="relative">
+      {frontmatter.opinion && <OpinionTag/>}
+      <img
+        class="custom-shadow aspect-[16/9] object-cover max-w-200"
+        src={frontmatter.image.url}
+        alt={frontmatter.image.alt}
+      />
+    </div>
 
     <div class="flex flex-row items-center gap-2">
       <img
@@ -93,7 +97,7 @@ const sameWeekStoryArray = fullStoryArray.filter((story) => story.data.date.getT
     <Separator title="In This Issue:"/>
     <div class="grid grid-cols-2 gap-8 pb-20">
       {sameWeekStoryArray.map((weekStory) =>
-        <IndexStoryCard
+        <StoryCard
           id={weekStory.id}
           title={weekStory.data.title}
           opinion={weekStory.data.opinion}

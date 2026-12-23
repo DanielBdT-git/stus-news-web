@@ -1,4 +1,5 @@
 ---
+import OpinionTag from "../components/OpinionTag.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { getCollection } from "astro:content";
 // maybe do pagination at some point if there are too many stories at once
@@ -37,9 +38,7 @@ function formatDate(date:Date) {
               id="image"
             >
             {story.data.opinion &&
-              <div class="absolute -top-5 -left-3 bg-sky-300 custom-shadow p-2">
-                OPINION
-              </div>
+              <OpinionTag/>
             }
           </div>
           <div class="flex flex-col gap-2">

@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import IndexStoryCard from "../components/IndexStoryCard.astro";
+import StoryCard from "../components/StoryCard.astro";
 import { getCollection } from "astro:content";
 import StoryLayout from "../layouts/StoryLayout.astro";
 const fullStoryArray = await getCollection("stories");
@@ -29,7 +29,7 @@ const topStory = latestStoryArray.find((story) => story.data.top);
 <BaseLayout title="Stu's News" header="Latest News">
 	<div class="grid grid-cols-2 grid-rows-3 gap-8">
 		{topStory &&
-			<IndexStoryCard
+			<StoryCard
 				id={topStory.id}
 				title={topStory.data.title}
 				top={true}
@@ -38,7 +38,7 @@ const topStory = latestStoryArray.find((story) => story.data.top);
 			/>
 		}
 		{latestStoryArray.map((story) => (story.data.top !== true &&
-			<IndexStoryCard
+			<StoryCard
 				id={story.id}
 				title={story.data.title}
 				top={false}

@@ -1,4 +1,6 @@
 ---
+import OpinionTag from "./OpinionTag.astro";
+
 const {id, title, top, src, opinion} = Astro.props;
 const classes =  `${top ? "row-span-full gap-8" : "justify-center"} relative flex flex-col p-12 custom-shadow hover:bg-brown/10`
 ---
@@ -8,7 +10,7 @@ const classes =  `${top ? "row-span-full gap-8" : "justify-center"} relative fle
   href={`/stories/${id}`}
   target="_blank"
 >
-  {opinion && <div class="absolute bg-blue-300 px-4 py-2 custom-shadow -left-4 -top-4">OPINION</div>}
+  {opinion && <OpinionTag/>}
   {top && <img src={src} class="h-full w-full object-cover border-1 border-brown"/>}
   <p class="text-2xl text-brown">{title}</p>
 </a>
