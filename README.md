@@ -17,7 +17,7 @@ Here's how to upload stories manually:
     - If you're using your terminal, use `git checkout uploads`.<br>
 3. Head to `/public/story_images` and place your image there if you want to upload one. The WebP image format is strongly encouraged as it tends to load faster. You may also use an image from the internet; that will come back in step 5.
     - If you're using your browser, click "Add file" and choose "Upload files."<br>
-4. Head to `/src/pages/stories` and make a new file named `[week_number]-[story_number]-[title].md`, which would look something like: `3-2-story-title.md`. Make sure you keep everything lowercase and use hyphens instead of spaces. Note that this naming scheme is temporary and I will get rid of week/story numbers in the near future. This just makes it easier for me while the site is in development.
+4. Head to `/src/pages/stories` and make a new file named `[week_number]-[story_number]-[title].md`, which would look something like: `3-2-story-title.md`. Make sure you keep the entire title lowercase and use hyphens instead of spaces. Note that this naming scheme is temporary and I will get rid of week/story numbers in the near future. This just makes it easier for me while the site is in development.
     - If you're using your browser, click "Add file" in the `stories` folder.
     - If you're using your terminal, just make the file at that directory.<br>
 5. Paste the [template](#markdown-template) into the file and fill in every data field *except `layout`*.
