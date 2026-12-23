@@ -3,7 +3,7 @@ layout: "/src/layouts/StoryLayout.astro"
 title: "Billionaire Warren Buffet Dies at 96"
 opinion: false
 author: "Ethan Bartie"
-date: 2026-11-30
+date: 2026-12-7
 image:
   url: "/story_images/5-3-Billionaire-Warren-Buffet-Dead.webp"
   alt: "A photo of Warren Buffet"

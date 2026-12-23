@@ -3,7 +3,7 @@ layout: "/src/layouts/StoryLayout.astro"
 title: "Veterinarian Shortage"
 opinion: false
 author: "Jenaye Moffat"
-date: 2026-11-30
+date: 2026-12-7
 image:
   url: "/story_images/5-4-Veterinarian-Shortage.webp"
   alt: "A photo of Ontario Verterinary College Dean Jeff Wichtel speaking with verterinary students"
