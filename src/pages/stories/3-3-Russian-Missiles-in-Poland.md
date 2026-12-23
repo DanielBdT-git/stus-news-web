@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "Russian Missiles in Poland"
+opinion: false
 author: "Nicholas Kadyk"
 date: 2026-11-23
 image:
