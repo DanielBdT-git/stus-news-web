@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "Company Denies Firing Wainwright Nurse"
+opinion: false
 author: "Nicholas Kadyk"
 date: 2026-11-30
 image:
