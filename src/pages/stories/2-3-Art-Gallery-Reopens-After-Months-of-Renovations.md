@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "Art Gallery Repoens after Months of Renovations"
+opinion: false
 author: "Eleanor Teigland"
 date: 2026-11-16
 issue: 2
