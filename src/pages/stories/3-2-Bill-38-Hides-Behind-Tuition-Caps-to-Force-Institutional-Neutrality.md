@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "Bill 38 Hides Behind Tuition Caps to Force Institutional Neutrality"
+opinion: true
 author: "Eleanor Teigland"
 date: 2026-11-23
 image:
