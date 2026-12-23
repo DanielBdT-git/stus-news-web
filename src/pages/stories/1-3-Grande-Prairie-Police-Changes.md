@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "Grande Prairie Police Changes"
+opinion: false
 author: "Jenaye Moffat"
 date: 2026-11-02
 image:
