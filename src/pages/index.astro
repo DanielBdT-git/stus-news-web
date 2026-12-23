@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import IndexStoryCard from "../components/IndexStoryCard.astro";
 import { getCollection } from "astro:content";
+import StoryLayout from "../layouts/StoryLayout.astro";
 const fullStoryArray = await getCollection("stories");
 
 // The home page only needs stories from the latest publication, so we need to find
@@ -19,38 +21,29 @@ const latestStoryArray = fullStoryArray.filter((story) => story.data.date.getTim
 // this bit here gets the "top" story - the big one that's on the left
 // also remove it from the other array
 const topStory = latestStoryArray.find((story) => story.data.top);
-
-// finally, remove that one from the array
-const latestNotTopStoryArray = latestStoryArray.filter((story) => !story.data.top)
 ---
 
-<!-- 
-alr so I made a "top" property for markdown stories.
-I plan to have it dictate which story is the big one on the homepage.
--->
-
+<!-- Maybe there's a better way to do this with only one map,
+ but how would that account for the top story being the first child? 
+ What is nice is that it would pull `top` from its data...-->
 <BaseLayout title="Stu's News" header="Latest News">
-	<div class="flex flex-row gap-8">
+	<div class="grid grid-cols-2 grid-rows-3 gap-8">
 		{topStory &&
-			<a
-				class="flex flex-col p-12 justify-between custom-shadow hover:bg-brown/10 w-150"
-				href={`/stories/${topStory.id}`}
-				target="_blank"
-			>
-				<img src={topStory.data.image.url}/>
-				<p class="text-2xl text-brown">{topStory.data.title}</p>
-			</a>
+			<IndexStoryCard
+				id={topStory.id}
+				title={topStory.data.title}
+				top={true}
+				src={topStory.data.image.url}
+				opinion={topStory.data.opinion}
+			/>
 		}
-		<div class="flex flex-col gap-8">
-			{latestNotTopStoryArray.map((story) => 
-				<a
-					class="p-12 custom-shadow hover:bg-brown/10"
-					href={`/stories/${story.id}`}
-					target="_blank"
-				>
-					<p class="text-2xl text-brown">{story.data.title}</p>
-				</a>
-			)}
-		</div>
+		{latestStoryArray.map((story) => (story.data.top !== true &&
+			<IndexStoryCard
+				id={story.id}
+				title={story.data.title}
+				top={false}
+				opinion={story.data.opinion}
+			/>
+		))}
 	</div>
 </BaseLayout>
