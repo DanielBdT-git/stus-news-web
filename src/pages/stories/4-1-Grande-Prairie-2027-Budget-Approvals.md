@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "Grande Prairie 2027 Budget Approvals"
+opinion: false
 author: "Eleanor Teigland"
 date: 2026-11-30
 image:
