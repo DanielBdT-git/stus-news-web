@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
 import Prose from "../components/Prose.astro"; // the Prose component handles tailwind styling for markdown
+import Separator from "../components/Separator.astro";
 
 // these two are for checking if the pfp image exists
 import fs from "node:fs";
@@ -35,6 +36,14 @@ const imageExists = fs.existsSync(path.join(process.cwd(), "public", "members", 
 
 // finally, set the path to return "unknown.webp" if it doesn't
 const authorImagePath = `/members/${imageExists ? authorFirstName : "unknown"}.webp`;
+
+// this bit here fetches all stories from the same issue to put at the bottom of the page
+// it checks that the date matches and that the title does not
+import { getCollection } from "astro:content";
+import IndexStoryCard from "../components/IndexStoryCard.astro";
+const fullStoryArray = await getCollection("stories");
+const sameWeekStoryArray = fullStoryArray.filter((story) => story.data.date.getTime() === new Date(frontmatter.date).getTime() && story.data.title != frontmatter.title);
+// apparently you can't === the dates normally so you gotta do .getTime() and the new Date().getTime() thing here 
 ---
 
 <BaseLayout title={`${frontmatter.title} | Stu's News`} header={frontmatter.title}>
@@ -64,7 +73,6 @@ const authorImagePath = `/members/${imageExists ? authorFirstName : "unknown"}.w
 
     <div class="flex flex-col gap-1 text-brown/80">
       <p>Image credit: {frontmatter.credits.image}</p>
-      
       <!-- only render the ul if there are sources, otherwise put the span -->
       {frontmatter.credits.sources ?
         <span>Sources:</span>
@@ -80,6 +88,18 @@ const authorImagePath = `/members/${imageExists ? authorFirstName : "unknown"}.w
       :
       	<span>Source: Primary</span>
       }
+    </div>
+
+    <Separator title="In This Issue:"/>
+    <div class="grid grid-cols-2 gap-8 pb-20">
+      {sameWeekStoryArray.map((weekStory) =>
+        <IndexStoryCard
+          id={weekStory.id}
+          title={weekStory.data.title}
+          opinion={weekStory.data.opinion}
+          top={false}
+        />
+      )}
     </div>
   </div>
 </BaseLayout>
