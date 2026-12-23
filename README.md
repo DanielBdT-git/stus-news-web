@@ -83,11 +83,12 @@ Since the NWPSA wants to own the official domain (not the vercel one), I might e
 ## Tasks
 |📋Item|Status|
 |----|------|
-|Initial Setup|🟢done|
-|News|🟢done|
-|Comics|🔴to do|
-|Games|🔴to do|
-|Accessibility|🔴to do|
-|Pages CMS|🔴to do|
-|Newsletter|🔴to do|
-|Donations|🔴to do?|
+|Initial Setup|🟢 done|
+|News|🟢 done|
+|Mobile Layout|🟡 working|
+|Pages CMS|🔴 to do|
+|Accessibility|🔴 to do|
+|Comics|🔴 to do|
+|Games|🔴 to do|
+|Newsletter|🔴 to do|
+|Donations|🔴 to do?|
