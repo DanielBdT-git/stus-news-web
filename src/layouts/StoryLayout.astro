@@ -52,7 +52,7 @@ const sameWeekStoryArray = fullStoryArray.filter((story) => story.data.date.getT
     <div class="relative">
       {frontmatter.opinion && <OpinionTag/>}
       <img
-        class="custom-shadow aspect-[16/9] object-cover max-w-200"
+        class="custom-shadow aspect-[16/9] object-cover object-center w-full"
         src={frontmatter.image.url}
         alt={frontmatter.image.alt}
       />

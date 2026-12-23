@@ -35,6 +35,8 @@ const topStory = latestStoryArray.find((story) => story.data.top);
 				top={true}
 				src={topStory.data.image.url}
 				opinion={topStory.data.opinion}
+				body={topStory.body}
+				bold={true}
 			/>
 		}
 		{latestStoryArray.map((story) => (story.data.top !== true &&
@@ -43,6 +45,8 @@ const topStory = latestStoryArray.find((story) => story.data.top);
 				title={story.data.title}
 				top={false}
 				opinion={story.data.opinion}
+				body={story.body}
+				bold={true}
 			/>
 		))}
 	</div>
