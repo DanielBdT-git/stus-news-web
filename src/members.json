@@ -1,7 +1,7 @@
 [
   {
     "name": "Nick Kadyk",
-    "role": "President, Writer",
+    "role": "President, Reporter",
     "image": "nicholas.webp",
     "icon": "crown"
   },
@@ -13,7 +13,7 @@
   },
   {
     "name": "Arthur Peirson",
-    "role": "Layout Deisgner",
+    "role": "Layout Designer",
     "image": "arthur.webp",
     "icon": "newspaper"
   },
@@ -31,7 +31,7 @@
   },
   {
     "name": "Jenaye",
-    "role": "Writer",
+    "role": "Reporter",
     "image": "jenaye.webp",
     "icon": "pen-nib"
   },
@@ -43,7 +43,7 @@
   },
   {
     "name": "Connor Anderson",
-    "role": "Writer",
+    "role": "Reporter",
     "image": "connor.webp",
     "icon": "pen-nib"
   },
@@ -54,7 +54,7 @@
   },
   {
     "name": "Eleanor Teigland",
-    "role": "Writer",
+    "role": "Reporter",
     "icon": "pen-nib"
   },
   {
