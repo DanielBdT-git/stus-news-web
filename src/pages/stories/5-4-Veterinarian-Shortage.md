@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "Veterinarian Shortage"
+opinion: false
 author: "Jenaye Moffat"
 date: 2026-11-30
 image:
