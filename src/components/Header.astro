@@ -2,14 +2,17 @@
 import HeaderLink from "./HeaderLink.astro";
 ---
 
-<header class="flex flex-row sticky top-0 z-99 p-4 gap-10 bg-beige/80 border-b-2 border-beige backdrop-blur-xs text-brown ">
+<header class="flex flex-row sticky top-0 z-99 p-4 gap-12 text-brown bg-beige/90 backdrop-blur-xs border-2 border-beige">
   <a class="flex flex-row p-2 gap-2 items-center" href="/">
     <img src="/nwpsa.webp" class="h-10" alt="NWPSA" />
-    <h2 class="text-xl">Stu's News</h2>
+    <span class="ph ph-x"></span>
+    <img src="/logo_placeholder.webp" class="h-10" alt="SN" />
+    <h2 class="text-xl font-bold">Stu's News</h2>
   </a>
   <div class="flex flex-row gap-4 items-center">
     <HeaderLink href="/">Latest News</HeaderLink>
     <HeaderLink href="/stories">All Stories</HeaderLink>
+    <HeaderLink href="/comics">Comics</HeaderLink>
     <HeaderLink href="/games">Games</HeaderLink>
     <HeaderLink href="/about">About Us</HeaderLink>
   </div>

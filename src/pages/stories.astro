@@ -1,0 +1,53 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getCollection } from "astro:content";
+// maybe do pagination at some point if there are too many stories at once
+
+// first we need to sort the collection object by date
+// https://docs.astro.build/en/guides/content-collections/#querying-build-time-collections
+const storyArray = (await getCollection("stories")).sort(
+  (a,b) => b.data.date.valueOf() - a.data.date.valueOf(),
+);
+
+// this bit here is used to properly format dates
+// https://petermorgan.dev/blog/format-blog-post-dates-astro/
+const dateOptions: object = {
+	year: "numeric",
+	month: "long",
+	day: "numeric",
+};
+function formatDate(date:Date) {
+  return new Date(date).toLocaleDateString("en-US", dateOptions);
+}
+---
+
+<BaseLayout title="All Stories | Stu's News" header="All Stories">
+  <ul class="divide-dashed divide-y-1 divide-brown/50">
+    {storyArray.map((story) => 
+      <li>
+        <a
+          href={`/stories/${story.id}`}
+          class="flex flex-row gap-8 items-center p-12 hover:bg-brown/10"
+          id="link"
+        >
+          <div class="relative">
+            <img
+              src={story.data.image.url}
+              class="aspect-square w-60 object-cover custom-shadow"
+              id="image"
+            >
+            {story.data.opinion &&
+              <div class="absolute -top-5 -left-3 bg-sky-300 custom-shadow p-2">
+                OPINION
+              </div>
+            }
+          </div>
+          <div class="flex flex-col gap-2">
+            <h2 class="text-2xl max-w-100">{story.data.title}</h2>
+            <p class="text-brown/90">{formatDate(story.data.date)}</p>
+          </div>
+        </a>
+      </li>
+    )}
+  </ul>
+</BaseLayout>
