@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "JPII Student Walkout"
+opinion: false
 author: "Nicholas Kadyk"
 date: 2026-11-02
 image:
