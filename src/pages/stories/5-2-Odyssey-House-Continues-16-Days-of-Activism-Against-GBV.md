@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "Oddyssey House Continues 16 Days of Activism Against GBV"
+opinion: false
 author: "Arthur Peirson"
 date: 2026-12-7
 image:
