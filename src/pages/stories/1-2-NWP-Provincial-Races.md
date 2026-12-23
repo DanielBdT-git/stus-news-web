@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "NWP Provincial Races"
+opinion: false
 author: "Nicholas Kadyk"
 date: 2026-11-02
 image:
