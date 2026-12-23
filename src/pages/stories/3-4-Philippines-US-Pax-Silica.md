@@ -1,6 +1,7 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
 title: "Philippines-US Pax Silica"
+opinion: false
 author: "Wyatt Bermudez"
 date: 2026-11-23
 image:
