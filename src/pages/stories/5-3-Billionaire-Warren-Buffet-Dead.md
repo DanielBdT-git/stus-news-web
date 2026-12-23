@@ -1,6 +1,6 @@
 ---
 layout: "/src/layouts/StoryLayout.astro"
-title: "Billionaire Warren Buffet Dead"
+title: "Billionaire Warren Buffet Dies at 96"
 opinion: false
 author: "Ethan Bartie"
 date: 2026-11-30
