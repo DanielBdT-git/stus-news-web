@@ -28,21 +28,18 @@ function formatDate(date:Date) {
       <li>
         <a
           href={`/stories/${story.id}`}
-          class="flex flex-row gap-8 items-center p-12 hover:bg-brown/10"
-          id="link"
+          class="flex flex-row gap-8 items-center px-0 py-8 md:px-12 md:py-12 hover:bg-brown/10"
         >
-          <div class="relative">
+          <div class="relative shrink-0 w-32 sm:w-40 md:w-60">
             <img
               src={story.data.image.url}
-              class="aspect-square w-60 object-cover custom-shadow"
-              id="image"
+              alt={story.data.image.alt}
+              class="aspect-square w-full object-cover custom-shadow"
             >
-            {story.data.opinion &&
-              <OpinionTag/>
-            }
+            {story.data.opinion && <OpinionTag/>}
           </div>
           <div class="flex flex-col gap-2">
-            <h2 class="text-2xl max-w-100">{story.data.title}</h2>
+            <h2 class="text-xl md:text-2xl max-w-100">{story.data.title}</h2>
             <p class="text-brown/90">{formatDate(story.data.date)}</p>
           </div>
         </a>

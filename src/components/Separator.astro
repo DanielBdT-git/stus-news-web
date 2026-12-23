@@ -2,7 +2,8 @@
 const {title} = Astro.props;
 ---
 
-<div class="flex flex-row pb-16 pt-20 gap-4 w-full items-center justify-center text-brown">
-  <hr class="w-full"/>
-  <h1 class="text-4xl absolute bg-beige p-4">{title}</h1>
+<div class="flex flex-row w-full items-center justify-center text-brown">
+  <div class="bg-brown flex-1 h-px"></div>
+  <h1 class="text-4xl p-4 text-center">{title}</h1>
+  <div class="bg-brown flex-1 h-px"></div>
 </div>

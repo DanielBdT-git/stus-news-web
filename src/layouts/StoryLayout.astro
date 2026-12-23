@@ -95,7 +95,7 @@ const sameWeekStoryArray = fullStoryArray.filter((story) => story.data.date.getT
     </div>
 
     <Separator title="In This Issue:"/>
-    <div class="grid grid-cols-2 gap-8 pb-20">
+    <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-8 pb-20">
       {sameWeekStoryArray.map((weekStory) =>
         <StoryCard
           id={weekStory.id}

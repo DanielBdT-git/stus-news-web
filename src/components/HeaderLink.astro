@@ -1,10 +1,11 @@
 ---
-const {href} = Astro.props;
+const {href, mobile} = Astro.props;
+const classes = mobile ? "text-2xl font-bold bg-beige hover:bg-brown/10 custom-shadow p-4 w-full" : "hover:underline underline-offset-4 decoration-2 decoration-sky-500"
 ---
 
 <a
   href={href}
-  class="hover:underline underline-offset-4 decoration-2 decoration-sky-500"
+  class={classes}
 >
   <slot/>
 </a>

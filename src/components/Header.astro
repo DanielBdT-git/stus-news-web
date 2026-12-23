@@ -1,19 +1,49 @@
 ---
 import HeaderLink from "./HeaderLink.astro";
+
+// For responsiveness, the row of links is shown on medium and hidden on small,
+// and the menu button is shown on small and hidden on medium.
+
+// NOTE that Tailwind breakpoints mark MINIMUM widths, so anything 
+// below that breakpoint and it will not apply!
 ---
 
-<header class="flex flex-row sticky top-0 z-99 p-4 gap-12 text-brown bg-beige/90 backdrop-blur-xs border-2 border-beige">
+<header class="flex flex-row sticky top-0 z-99 p-4 gap-12 justify-between md:justify-start text-brown bg-beige/90 backdrop-blur-xs border-2 border-beige">
   <a class="flex flex-row p-2 gap-2 items-center" href="/">
     <img src="/nwpsa.webp" class="h-10" alt="NWPSA" />
     <span class="ph ph-x"></span>
     <img src="/logo_placeholder.webp" class="h-10" alt="SN" />
     <h2 class="text-xl font-bold">Stu's News</h2>
   </a>
-  <div class="flex flex-row gap-4 items-center">
+
+  <div class="hidden md:flex md:flex-row gap-4 items-center">
     <HeaderLink href="/">Latest News</HeaderLink>
     <HeaderLink href="/stories">All Stories</HeaderLink>
     <HeaderLink href="/comics">Comics</HeaderLink>
     <HeaderLink href="/games">Games</HeaderLink>
     <HeaderLink href="/about">About Us</HeaderLink>
+  </div>
+
+  <button
+    class="flex md:hidden items-center justify-center cursor-pointer"
+    popovertarget="mobileMenu"
+  >
+    <i class="ph ph-list text-4xl text-brown"></i>
+  </button>
+  <div
+    popover
+    id="mobileMenu"
+    class=" w-dvw h-dvh bg-beige/90 backdrop-blur-xs"
+  >
+  <div class="flex flex-row justify-end px-4 py-7">
+    <button class="ph ph-x text-4xl text-brown cursor-pointer" popovertarget="mobileMenu"></button>
+  </div>
+  <div class="flex flex-col justify-end items-center gap-8 p-12">
+    <HeaderLink mobile href="/">Latest News</HeaderLink>
+    <HeaderLink mobile href="/stories">All Stories</HeaderLink>
+    <HeaderLink mobile href="/comics">Comics</HeaderLink>
+    <HeaderLink mobile href="/games">Games</HeaderLink>
+    <HeaderLink mobile href="/about">About Us</HeaderLink>
+  </div>
   </div>
 </header>

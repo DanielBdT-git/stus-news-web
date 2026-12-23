@@ -27,13 +27,14 @@ const topStory = latestStoryArray.find((story) => story.data.top);
  but how would that account for the top story being the first child? 
  What is nice is that it would pull `top` from its data...-->
 <BaseLayout title="Stu's News" header="Latest News">
-	<div class="grid grid-cols-2 grid-rows-3 gap-8">
+	<div class="grid sm:grid-cols-1 md:grid-cols-2 grid-rows-3 gap-8">
 		{topStory &&
 			<StoryCard
 				id={topStory.id}
 				title={topStory.data.title}
 				top={true}
 				src={topStory.data.image.url}
+				alt={topStory.data.image.alt}
 				opinion={topStory.data.opinion}
 				body={topStory.body}
 				bold={true}
