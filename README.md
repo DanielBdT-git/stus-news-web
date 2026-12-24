@@ -85,7 +85,7 @@ Since the NWPSA wants to own the official domain (not the vercel one), I might e
 |----|------|
 |Initial Setup|🟢 done|
 |News|🟢 done|
-|Mobile Layout|🟡 working|
+|Mobile Layout|🟢 done|
 |Pages CMS|🔴 to do|
 |Accessibility|🔴 to do|
 |Comics|🔴 to do|
