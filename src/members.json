@@ -18,28 +18,10 @@
     "icon": "newspaper"
   },
   {
-    "name": "Wyatt Bermudez",
-    "role": "Artist",
-    "image": "wyatt.webp",
-    "icon": "paint-brush"
-  },
-  {
-    "name": "Emma Colley",
-    "role": "Artist",
-    "image": "emma.webp",
-    "icon": "paint-brush"
-  },
-  {
     "name": "Jenaye",
     "role": "Reporter",
     "image": "jenaye.webp",
     "icon": "pen-nib"
-  },
-  {
-    "name": "Sebastian Contreras",
-    "role": "He's here for the vibes",
-    "image": "sebastian.webp",
-    "icon": "smiley"
   },
   {
     "name": "Connor Anderson",
@@ -55,11 +37,31 @@
   {
     "name": "Eleanor Teigland",
     "role": "Reporter",
-    "icon": "pen-nib"
+    "icon": "pen-nib",
+    "image": "eleanor.webp"
+  },
+  {
+    "name": "Wyatt Bermudez",
+    "role": "Artist",
+    "image": "wyatt.webp",
+    "icon": "paint-brush"
+  },
+  {
+    "name": "Emma Colley",
+    "role": "Artist",
+    "image": "emma.webp",
+    "icon": "paint-brush"
   },
   {
     "name": "Brody Deveaux",
     "role": "Games",
-    "icon": "puzzle-piece"
+    "icon": "puzzle-piece",
+    "image": "brody.webp"
+  },
+  {
+    "name": "Sebastian Contreras",
+    "role": "He's here for the vibes",
+    "image": "sebastian.webp",
+    "icon": "smiley"
   }
 ]
