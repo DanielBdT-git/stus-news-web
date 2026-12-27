@@ -12,7 +12,8 @@ content:
       - name: layout
         label: Layout
         description: Do not touch.
-        type: file
+        type: string
+        default: "/src/layouts/StoryLayout.astro"
         hidden: true
     
       - name: title
@@ -53,6 +54,8 @@ content:
             label: Image
             description: Upload a WEBP image.
             type: image
+            options:
+              extensions: webp
             required: true
           - name: alt
             label: Alt text
