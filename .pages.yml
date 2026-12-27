@@ -9,6 +9,12 @@ content:
     type: collection
     path: src/pages/stories
     fields:
+      - name: layout
+        label: Layout
+        description: Do not touch.
+        type: file
+        hidden: true
+    
       - name: title
         label: Title
         description: Title of the story. Remember to use title caps.
