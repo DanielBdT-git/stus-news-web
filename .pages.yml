@@ -16,13 +16,13 @@ content:
         required: true
 
       - name: author
-        label: author
+        label: Author
         description: Author of the story. Use full names and proper caps.
         type: string
         required: true
 
       - name: date
-        label: date
+        label: Date
         description: Date of publication for the ISSUE, not when you wrote the story. This will usually be a Monday.
         type: date
         required: true
