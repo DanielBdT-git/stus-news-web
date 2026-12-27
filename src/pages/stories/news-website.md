@@ -2,7 +2,7 @@
 layout: "/src/layouts/StoryLayout.astro"
 title: "Stu's News is on the Internet!"
 opinion: false
-top: true
+top: false
 author: "Daniel Breuls de Tiecken"
 date: 2026/12/07
 image:
