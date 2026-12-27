@@ -52,10 +52,11 @@ content:
         fields:
           - name: url
             label: Image
-            description: Upload a WEBP image.
+            description: WEBP images are optimal.
             type: image
             options:
-              extensions: webp
+              extensions: [webp, png, jpg, jpeg]
+              rename: true
             required: true
           - name: alt
             label: Alt text
