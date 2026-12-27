@@ -1,6 +1,7 @@
 media:
   input: public/story_images
   output: /story_images
+  icon: image-3
 
 content:
   - name: stories
@@ -8,6 +9,7 @@ content:
     icon: newspaper
     type: collection
     path: src/pages/stories
+    filename: '{primary}.md'
     fields:
       - name: layout
         label: Layout
