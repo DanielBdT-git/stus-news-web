@@ -3,7 +3,7 @@ layout: "/src/layouts/StoryLayout.astro"
 title: "Company Denies Firing Wainwright Nurse"
 opinion: false
 author: "Nicholas Kadyk"
-date: 2026-11-30
+date: 2026/11/30
 image:
   url: "/story_images/4-2-Company-denies-firing-Wainwright-nurse.webp"
   alt: "A photo of three individuals sitting at a table. The individual on the left is Pierre Poilievre, across from him is the wainwright nurse and another individual."

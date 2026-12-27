@@ -39,7 +39,7 @@ title: "Story Title"
 opinion: false
 top: false
 author: "Author's Name"
-date: YYYY-MM-DD
+date: YYYY/MM/DD
 image:
   url: "https://example.com/image"
   alt: "Describe the image"

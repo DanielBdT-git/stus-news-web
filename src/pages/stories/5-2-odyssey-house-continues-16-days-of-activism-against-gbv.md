@@ -4,7 +4,7 @@ title: "Oddyssey House Continues 16 Days of Activism Against GBV"
 opinion: false
 top: true
 author: "Arthur Peirson"
-date: 2026-12-7
+date: 2026/12/7
 image:
   url: "/story_images/5-2-Odyssey-House-Continues-16-Days-of-Activism-Against-GBV.webp"
   alt: "A photo of two individuals talking with the captions: 16 days of Activisim, Believing someone can make a difference. Listen without judgment"

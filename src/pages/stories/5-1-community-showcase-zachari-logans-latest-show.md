@@ -3,7 +3,7 @@ layout: "/src/layouts/StoryLayout.astro"
 title: "Community Showcase: Zachari Logans Latest Show"
 opinion: false
 author: "Eleanor Teigland"
-date: 2026-12-7
+date: 2026/12/7
 image:
   url: "/story_images/5-1-Community-Showcase-Zachari-Logans-Latest-Show .webp"
   alt: "A photo of the Exhibition"

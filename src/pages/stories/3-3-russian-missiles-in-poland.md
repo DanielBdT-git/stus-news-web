@@ -3,7 +3,7 @@ layout: "/src/layouts/StoryLayout.astro"
 title: "Russian Missiles in Poland"
 opinion: false
 author: "Nicholas Kadyk"
-date: 2026-11-23
+date: 2026/11/23
 image:
   url: "/story_images/3-3-Russian-Missiles-in-Poland.webp"
   alt: "A photo of an urban area with a red circle outlining an explosion in the background"

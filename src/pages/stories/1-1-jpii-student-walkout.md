@@ -4,7 +4,7 @@ title: "JPII Student Walkout"
 opinion: false
 top: true
 author: "Nicholas Kadyk"
-date: 2026-11-02
+date: 2026/11/02
 image:
   url: "/story_images/1-1-JPII-Student-Walkout.webp"
   alt: "A photo of John Paul II Catholic High School"

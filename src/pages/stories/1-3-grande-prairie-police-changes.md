@@ -3,7 +3,7 @@ layout: "/src/layouts/StoryLayout.astro"
 title: "Grande Prairie Police Changes"
 opinion: false
 author: "Jenaye Moffat"
-date: 2026-11-02
+date: 2026/11/02
 image:
   url: "/story_images/1-3-Grande-Prairie-Police-Changes.webp"
   alt: "A photo of a Grande Prairie Police Service car"

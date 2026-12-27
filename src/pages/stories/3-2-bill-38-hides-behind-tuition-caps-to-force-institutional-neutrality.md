@@ -4,7 +4,7 @@ title: "Bill 38 Hides Behind Tuition Caps to Force Institutional Neutrality"
 opinion: true
 top: true
 author: "Eleanor Teigland"
-date: 2026-11-23
+date: 2026/11/23
 image:
   url: "/story_images/3-2-Bill-38-Hides-Behind-Tuition-Caps-to-Force-Institutional-Neutrality.webp"
   alt: "A photo of a pen and some flowers resting on a piece of paper with some writing on it."

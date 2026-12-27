@@ -3,7 +3,7 @@ layout: "/src/layouts/StoryLayout.astro"
 title: "Grande Prairie 2027 Budget Approvals"
 opinion: false
 author: "Eleanor Teigland"
-date: 2026-11-30
+date: 2026/11/30
 image:
   url: "/story_images/4-1-Grande-Prairie-2027-Budget-Approvals.webp"
   alt: "A image of the city of Grande Prairie logo "

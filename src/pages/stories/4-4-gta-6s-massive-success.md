@@ -4,7 +4,7 @@ title: "GTA 6's Massive Success"
 opinion: false
 top: true
 author: "Jenaye Moffatt"
-date: 2026-11-30
+date: 2026/11/30
 image:
   url: "/story_images/4-4-GTA-6s-Massive-Success.webp"
   alt: "An image of a player character facing away from view inside the GTA VI game."

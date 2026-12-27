@@ -3,7 +3,7 @@ layout: "/src/layouts/StoryLayout.astro"
 title: "Art Gallery Repoens after Months of Renovations"
 opinion: false
 author: "Eleanor Teigland"
-date: 2026-11-16
+date: 2026/11/16
 issue: 2
 image:
   url: "/story_images/2-3-Art-Gallery-Reopens-After-Months-of-Renovations.webp"

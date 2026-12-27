@@ -3,7 +3,7 @@ layout: "/src/layouts/StoryLayout.astro"
 title: "Alberta Voter Leak Leads to Proposed Change to Legislation "
 opinion: false
 author: "Arthur Peirson"
-date: 2026-11-30
+date: 2026/11/30
 image:
   url: "/story_images/4-3-Alberta-Voter-Leak-Leads-to-Proposed-Change-to-Legislation.webp"
   alt: "A photo of a hand placing a ballot into a ballot box"

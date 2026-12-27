@@ -3,7 +3,7 @@ layout: "/src/layouts/StoryLayout.astro"
 title: "Philippines-US Pax Silica"
 opinion: false
 author: "Wyatt Bermudez"
-date: 2026-11-23
+date: 2026/11/23
 image:
   url: "/story_images/3-4-Philippines-US-Pax-Silica.webp"
   alt: "A photo of a pile of pink sand"

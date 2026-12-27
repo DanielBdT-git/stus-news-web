@@ -3,7 +3,7 @@ layout: "/src/layouts/StoryLayout.astro"
 title: "NWP Provincial Races"
 opinion: false
 author: "Nicholas Kadyk"
-date: 2026-11-02
+date: 2026/11/02
 image:
   url: "/story_images/1-2-NWP-Provincial-Races.webp"
   alt: "A group photo of the athletes at the provincial cross-country event."

@@ -3,7 +3,7 @@ layout: "/src/layouts/StoryLayout.astro"
 title: "The Microsoft Outage"
 opinion: false
 author: "Arthur Peirson"
-date: 2026-11-16
+date: 2026/11/16
 issue: 2
 image:
   url: "/story_images/2-2-The-Microsoft-Outage.webp"

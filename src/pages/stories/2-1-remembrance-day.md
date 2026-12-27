@@ -3,7 +3,7 @@ layout: "/src/layouts/StoryLayout.astro"
 title: "Remembrance Day"
 opinion: false
 author: "Nicholas Kadyk"
-date: 2026-11-16
+date: 2026/11/16
 issue: 2
 image:
   url: "/story_images/2-1-Rembrance-Day.webp"
