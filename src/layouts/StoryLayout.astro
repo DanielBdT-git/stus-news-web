@@ -4,24 +4,13 @@ import Prose from "../components/Prose.astro"; // the Prose component handles ta
 import Separator from "../components/Separator.astro";
 import StoryCard from "../components/StoryCard.astro";
 import OpinionTag from "../components/OpinionTag.astro";
+import formatDate from "../utils/formatDate";
 
 // these two are for checking if the pfp image exists
 import fs from "node:fs";
 import path from "node:path";
 
 const {frontmatter} = Astro.props; // for some reason, `frontmatter` MUST be in curly brackets
-
-// this bit here is used to properly format dates
-// (same stuff as in src/pages/stories.astro)
-// https://petermorgan.dev/blog/format-blog-post-dates-astro/
-const dateOptions: object = {
-	year: "numeric",
-	month: "long",
-	day: "numeric",
-};
-function formatDate(date:Date) {
-  return new Date(date).toLocaleDateString("en-US", dateOptions);
-}
 
 // defining the author pfp image path here so that I can reuse it
 // it's a weird looking line so here's how it works:
@@ -64,7 +53,7 @@ const sameWeekStoryArray = fullStoryArray.filter((story) => story.data.date.getT
         class="rounded-full size-16 border-2 border-brown"
       />
       <div>
-        <p class="text-brown">{frontmatter.author}</p>
+        <p class=text-brown>by {frontmatter.author}</p>
         <p class="text-brown/75">{formatDate(frontmatter.date)}</p>
       </div>
     </div>
