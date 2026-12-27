@@ -14,7 +14,7 @@ content:
         description: Do not touch.
         type: string
         default: "/src/layouts/StoryLayout.astro"
-        hidden: true
+        hidden: false
     
       - name: title
         label: Title
