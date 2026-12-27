@@ -2,7 +2,6 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import StoryCard from "../components/StoryCard.astro";
 import { getCollection } from "astro:content";
-import StoryLayout from "../layouts/StoryLayout.astro";
 const fullStoryArray = await getCollection("stories");
 
 // The home page only needs stories from the latest publication, so we need to find
@@ -18,33 +17,18 @@ const latestStoryArray = fullStoryArray.filter((story) => story.data.date.getTim
 // this essentially looks at every entry in the full array and only keeps
 // whatever has a date property that matches latestTime
 
-// this bit here gets the "top" story - the big one that's on the left
-// also remove it from the other array
-const topStory = latestStoryArray.find((story) => story.data.top);
+// make another new array with all top stories, then all non-top stories
+const sortedStoryArray = [...latestStoryArray.filter((story) => story.data.top === true), ...latestStoryArray.filter((story) => story.data.top !== true)];
 ---
 
-<!-- Maybe there's a better way to do this with only one map,
- but how would that account for the top story being the first child? 
- What is nice is that it would pull `top` from its data...-->
 <BaseLayout title="Stu's News" header="Latest News">
-	<div class="grid sm:grid-cols-1 md:grid-cols-2 grid-rows-3 gap-8">
-		{topStory &&
-			<StoryCard
-				id={topStory.id}
-				title={topStory.data.title}
-				top={true}
-				src={topStory.data.image.url}
-				alt={topStory.data.image.alt}
-				opinion={topStory.data.opinion}
-				body={topStory.body}
-				bold={true}
-			/>
-		}
-		{latestStoryArray.map((story) => (story.data.top !== true &&
+	<div class="flex flex-col lg:grid lg:grid-cols-2 gap-8">
+		{sortedStoryArray.map((story) => (
 			<StoryCard
 				id={story.id}
 				title={story.data.title}
-				top={false}
+				top={story.data.top}
+				src={story.data.image.url}
 				opinion={story.data.opinion}
 				body={story.body}
 				bold={true}

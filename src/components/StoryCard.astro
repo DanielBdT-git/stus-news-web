@@ -1,15 +1,32 @@
 ---
 import OpinionTag from "./OpinionTag.astro";
 
-const {id, title, top, src, alt, opinion, body, bold} = Astro.props;
-const classes =  `${top ? "row-span-full gap-8" : "justify-center"} relative flex flex-col p-8 md:p-12 custom-shadow hover:bg-brown/10`
+const {id, title, top, src, alt, opinion, body} = Astro.props;
+//const classes = `${top ? "row-span-full flex-col" : "flex-row items-center justify-center"} relative flex p-6 md:p-12 gap-8 custom-shadow`
+const normClasses = `relative ${top ? "row-span-2 flex-col" : "flex-col md:flex-row"} flex p-6 gap-8 md:p-12 justify-center items-center custom-shadow`
 ---
 
-<a class={classes} href={`/stories/${id}`} >
+<article class={normClasses}>
   {opinion && <OpinionTag/>}
-  {top && <img src={src} alt={alt} class="h-min w-full object-cover border-1 border-brown"/>}
-  <div class="flex flex-col gap-4">
-    <h1 class={`text-2xl text-brown ${bold && "font-bold"}`}>{title}</h1>
-    <p class="line-clamp-2">{body}</p>
+  {src && <div class={`${!top && "flex-1"} h-full w-full`}>
+    <img
+      class="h-full w-full object-cover object-center"
+      src={src}
+      alt={alt}
+      />
+  </div>}
+  
+  <div class={`${!top && "flex-1"} flex flex-col gap-4`}>
+    <div class="flex flex-col gap-2 text-brown">
+      <h2 class="text-2xl font-bold">{title}</h2>
+      <span class="line-clamp-2">{body}</span>
+    </div>
+    <a
+      href={`/stories/${id}`}
+      class="w-max flex flex-row justify-center gap-1 items-center cursor-pointer text-brown border-2 border-brown hover:text-beige active:text-beige hover:bg-brown active:bg-brown px-4 py-2"
+    >
+      <span>read more</span>
+      <i class="ph-fill ph-paper-plane-right"></i>
+    </a>
   </div>
-</a>
+</article>
