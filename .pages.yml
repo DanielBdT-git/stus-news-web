@@ -1,0 +1,74 @@
+media:
+  input: public/story_images
+  output: /story_images
+
+content:
+  - name: stories
+    label: Stories
+    icon: newspaper
+    type: collection
+    path: src/pages/stories
+    fields:
+      - name: title
+        label: Title
+        description: Title of the story. Remember to use title caps.
+        type: string
+        required: true
+
+      - name: author
+        label: author
+        description: Author of the story. Use full names and proper caps.
+        type: string
+        required: true
+
+      - name: date
+        label: date
+        description: Date of publication for the ISSUE, not when you wrote the story. This will usually be a Monday.
+        type: date
+        required: true
+
+      - name: opinion
+        label: Opinion
+        description: States whether this story gets the "opinion" tag.
+        type: boolean
+        required: false
+
+      - name: top
+        label: Top story
+        description: States whether this is the top story of the issue. There should only be one of these per week.
+        type: boolean
+        required: false
+
+      - name: image
+        label: Cover image
+        type: object
+        fields:
+          - name: url
+            label: Image
+            description: Upload a WEBP image.
+            type: image
+            required: true
+          - name: alt
+            label: Alt text
+            description: Describe the image briefly for accessibility.
+            type: string
+            required: true
+
+      - name: credits
+        label: Credits
+        type: object
+        fields:
+          - name: image
+            label: Image credit
+            description: Who took the photo and/or where you got it. If a team member took it, just list them.
+            type: string
+            required: true
+          - name: sources
+            label: Sources
+            description: Web sources used in the story.
+            type: string
+            list: true
+
+      - name: body
+        label: Body
+        type: rich-text
