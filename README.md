@@ -92,3 +92,6 @@ Since the NWPSA wants to own the official domain (not the vercel one), I might e
 |Games|🔴 to do|
 |Newsletter|🔴 to do|
 |Donations|🔴 to do?|
+
+## License
+The MIT license only applies to the source code, so feel free to use the code as you wish. However, NWPSA Stu's News reserves all the rights to the original content (so not the images that we took from the internet).
