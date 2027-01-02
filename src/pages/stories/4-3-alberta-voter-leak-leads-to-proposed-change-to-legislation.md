@@ -11,4 +11,4 @@ credits:
   image: "Element5 Digital on Unsplash "
   sources: ["https://www.cbc.ca/news/canada/edmonton/alberta-voter-list-access-restrictions-9.7433163"]
 ---
- Elections Alberta is investigating a leak to voter information that involved a separatist group called the Centurion Project. The information leaked includes the full names, addresses, and contact information of at least 3 million Albertans. New legislation involving who gets access to the voter list is now being considered in response. 
+ Elections Alberta is investigating a voter information leak that involved a separatist group called the Centurion Project. The leaked information includes the full names, addresses, and contact information of at least 3 million Albertans. New legislation involving who gets access to the voter list is now being considered in response. 

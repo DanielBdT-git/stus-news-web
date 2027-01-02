@@ -11,4 +11,4 @@ credits:
   image: "The Guardian"
   sources: ["https://apnews.com/article/poland-airspace-violation-ukraine-63386266cef90907913df2b456808a4d "]
 ---
-Two Russian missiles and a drone impacted near the Polish village of Nowy Lipowiec on Nov. 20th. Polish Prime Minister Donald Tusk claimed the strikes were an intentional provocation timed with  European military drills. The story is developing as of writing this.
+Two Russian missiles and a drone impacted near the Polish village of Nowy Lipowiec on Nov. 20<sup>th</sup>. Polish Prime Minister Donald Tusk claimed the strikes were an intentional provocation timed with European military drills. The story is developing as of writing this.

@@ -11,4 +11,4 @@ credits:
   image: "Wikipedia"
   sources: ["https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html ", "https://www.bbc.com/news/articles/cjqqwk5j03ko"]
 ---
-Warren Buffett, former chairman and CEO of holding company Berkshire Hathaway, passed away on Tuesday, December 1st, 2026, at the age of 96. Several influential figures, such as Bill Clinton, Tim Cook, and Lebron James, have paid tribute to the billionaire. 
+Warren Buffett, former chairman and CEO of holding company Berkshire Hathaway, passed away on Tuesday, December 1<sup>st</sup>, 2026, at the age of 96. Several influential figures, such as Bill Clinton, Tim Cook, and Lebron James, have paid tribute to the billionaire. 
